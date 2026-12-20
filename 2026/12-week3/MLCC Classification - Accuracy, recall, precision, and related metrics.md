@@ -60,7 +60,7 @@ A perfect model would have zero false positives and therefore a FPR of 0.0, whic
 For an imbalanced dataset, FPR is generally a more informative metric than accuracy.
 However, if the number of actual negatives is very low, FPR may not be an ideal choice, due to its volatility. 
 For example, if there are only four actual negatives in a dataset, one misclassification results in an FPR of 25%, while a second misclassification causes the FPR to jump to 50%. 
-In cases like this, [precision](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?_gl=1*zueb7e*_up*MQ..*_ga*MTAwNjUwNTMxMi4xNzk3NzcyODI4*_ga_SM8HXJ53K2*czE3OTc3NzI4MjgkbzEkZzAkdDE3OTc3NzI4MjgkajYwJGwwJGgw#precision) (described next) may be a more stable metric for evaluating the effects of false positives.
+In cases like this, [precision](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall#precision) (described next) may be a more stable metric for evaluating the effects of false positives.
 
 ## Precision (정밀도)
 
